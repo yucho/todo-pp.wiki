@@ -35,6 +35,7 @@ TaskSchema = {
     required: true
   },
   status: {
+    type: String,
     enum: ['open', 'closed'],
     default: 'open',
     required: true
