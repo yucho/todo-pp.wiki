@@ -1,4 +1,4 @@
 Live Demo
 
-- [Database Schema](../Database-Schema)
-- [Backend Routes](../Backend-Routes)
+- [Database Schema](Database-Schema)
+- [Backend Routes](Backend-Routes)
