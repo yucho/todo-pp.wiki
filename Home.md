@@ -1,3 +1,4 @@
 Live Demo
 
-- [Database Schema](https://github.com/yucho/todo-pp/wiki/Database-Schema)
+- [Database Schema](../Database-Schema)
+- [Backend Route](../Backend-Routes)
