@@ -39,6 +39,9 @@ TaskSchema = {
     enum: ['open', 'closed'],
     default: 'open',
     required: true
+  },
+  due: {
+    type: Date
   }
 };
 ```
