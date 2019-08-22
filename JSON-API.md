@@ -1,4 +1,4 @@
-Employ minimal [JSend](https://github.com/omniti-labs/jsend) API with slight customizations.
+Employ strict [JSend](https://github.com/omniti-labs/jsend) API, as befits a simple web app.
 
 ## Success (HTTP Status Code 200's)
 Required top-level keys: `status`, `data`
@@ -31,7 +31,7 @@ Required top-level keys: `status`, `data`
 ```
 
 ## Fail (400’s)
-Required top-level keys: `status`, `data`, `message`
+Required top-level keys: `status`, `data`
 
 ```JavaScript
 {
@@ -45,9 +45,7 @@ Required top-level keys: `status`, `data`, `message`
       name: "Error2Name",
       message: "error message 2"
     }
-  },
-  message: "failed message: error message 1, and error message 2"
-  name: "ErrorName"
+  }
 }
 ```
 
@@ -55,8 +53,7 @@ Required top-level keys: `status`, `data`, `message`
 ```JavaScript
 {
   status: "fail"
-  data: {},
-  message: "Unauthorized"
+  data: "Unauthorized"
 }
 ```
 
