@@ -1,6 +1,7 @@
 Employ minimal [JSend](https://github.com/omniti-labs/jsend) API with slight customizations.
 
 ## Success (HTTP Status Code 200's)
+Required top-level keys: `status`, `data`
 ##### index
 ```JavaScript
 {
@@ -30,6 +31,8 @@ Employ minimal [JSend](https://github.com/omniti-labs/jsend) API with slight cus
 ```
 
 ## Fail (400’s)
+Required top-level keys: `status`, `data`, `message`
+
 ```JavaScript
 {
   status: "fail"
@@ -58,6 +61,8 @@ Employ minimal [JSend](https://github.com/omniti-labs/jsend) API with slight cus
 ```
 
 ## Errors (500’s)
+Required top-level keys: `status`, `message`
+
 ##### Informative error
 ```JavaScript
 {
